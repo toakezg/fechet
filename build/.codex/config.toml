@@ -1,0 +1,7 @@
+model = "gpt-5"
+
+[workspace]
+root = "."
+
+[instructions]
+primary = "AGENTS.md"

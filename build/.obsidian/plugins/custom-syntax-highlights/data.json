@@ -1,0 +1,61 @@
+{
+  "extensionMappings": [
+    {
+      "extension": "tex",
+      "language": "tex"
+    },
+    {
+      "extension": "json",
+      "language": "json"
+    },
+    {
+      "extension": "yaml",
+      "language": "yaml"
+    },
+    {
+      "extension": "bib",
+      "language": "ini"
+    },
+    {
+      "extension": "markdown",
+      "language": "txt"
+    },
+    {
+      "extension": "gitkeep",
+      "language": "gitkeep"
+    },
+    {
+      "extension": "txt",
+      "language": "nd"
+    },
+    {
+      "extension": "env",
+      "language": "ini"
+    },
+    {
+      "extension": "conf",
+      "language": "ini"
+    },
+    {
+      "extension": "sql",
+      "language": "sql"
+    },
+    {
+      "extension": "conf",
+      "language": "conf"
+    },
+    {
+      "extension": "mapping",
+      "language": "md"
+    },
+    {
+      "extension": "codex",
+      "language": ".codex"
+    },
+    {
+      "extension": "py",
+      "language": "txt"
+    }
+  ],
+  "autoSwitchToReading": true
+}
